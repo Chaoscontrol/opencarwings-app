@@ -1,3 +1,27 @@
+## v0.0.35 - 2026-12-01 [Upstream Update]
+
+Upstream source: [`1.1 / 6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd`](https://github.com/developerfromjokela/opencarwings/commit/6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd).
+Comparison: [d566f5f...6c55e25](https://github.com/developerfromjokela/opencarwings/compare/d566f5fc01a028abbb20c5588428b9a34b333d1c...6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd).
+
+### Upstream commits
+
+- Quiet exception for FCMNotRegisteredError (6c55e25)
+- Implement pushing out notifications for shared access users (64fac4d)
+- Make another fully compliant serializer to take its place in AlertHistoryFullSerializer, stripping all unnecessary information out of it, while maintaining backwards compatibility. (27f3aeb)
+- Make another fully compliant serializer to take its place in AlertHistoryFullSerializer, stripping all unnecessary information out of it, while maintaining backwards compatibility. (b01a8a2)
+- chore(l10n): update Dutch translation (0a5627b)
+- chore(l10n): update Dutch translation (118ccc4)
+- chore(l10n): add Dutch translation (f430b6e)
+- Merge remote-tracking branch 'origin/main' (b02d1fa)
+- fix 2fa_required test (9e1c14d)
+- docs: rebuild static docs (3de0094)
+- Merge pull request #117 from CokkocZateki/docs-network-settings (37eaaed)
+- docs: rebuild static docs (23a8417)
+- Merge remote-tracking branch 'origin/main' (c856eb2)
+- Implement Shared Access (issue #62) (5808a28)
+- Implement Shared Access (issue #62) (d13ae5d)
+- docs: add network settings note to the LEAF ZE1 navi guide (c694712)
+
 ## v0.0.34 - 2026-11-27 [Upstream Update]
 
 Upstream source: [`1.1 / d566f5fc01a028abbb20c5588428b9a34b333d1c`](https://github.com/developerfromjokela/opencarwings/commit/d566f5fc01a028abbb20c5588428b9a34b333d1c).
