@@ -1,3 +1,17 @@
+## v0.0.36 - 2026-12-04 [Upstream Update]
+
+Upstream source: [`1.1 / a9cda6da23bfa5c5faf30092c8d82af700754f8b`](https://github.com/developerfromjokela/opencarwings/commit/a9cda6da23bfa5c5faf30092c8d82af700754f8b).
+Comparison: [6c55e25...a9cda6d](https://github.com/developerfromjokela/opencarwings/compare/6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd...a9cda6da23bfa5c5faf30092c8d82af700754f8b).
+
+### Upstream commits
+
+- Merge remote-tracking branch 'origin/main' (a9cda6d)
+- Bump django (8331339)
+- Merge pull request #114 from developerfromjokela/dependabot/pip/pycryptodome-approx-eq-4.6.0 (91a3028)
+- Merge pull request #118 from developerfromjokela/dependabot/pip/pyotp-approx-eq-2.12.2 (9d8716d)
+- Update pyotp requirement from ~=2.12.0 to ~=2.12.2 (979c7a9)
+- Update pycryptodome requirement from ~=4.5.0 to ~=4.6.0 (1b19b11)
+
 ## v0.0.35 - 2026-12-01 [Upstream Update]
 
 Upstream source: [`1.1 / 6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd`](https://github.com/developerfromjokela/opencarwings/commit/6c55e2528ce7899f85c894332dc7c9e6f8ea5ffd).
