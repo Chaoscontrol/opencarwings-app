@@ -1,3 +1,12 @@
+## v0.0.37 - 2026-12-12 [Upstream Update]
+
+Upstream source: [`1.1 / 4c6e146f466d7100469bab2189dc0dd58d990e74`](https://github.com/developerfromjokela/opencarwings/commit/4c6e146f466d7100469bab2189dc0dd58d990e74).
+Comparison: [a9cda6d...4c6e146](https://github.com/developerfromjokela/opencarwings/compare/a9cda6da23bfa5c5faf30092c8d82af700754f8b...4c6e146f466d7100469bab2189dc0dd58d990e74).
+
+### Upstream commits
+
+- Update SharedAccess serializers in views.py (4c6e146)
+
 ## v0.0.36 - 2026-12-04 [Upstream Update]
 
 Upstream source: [`1.1 / a9cda6da23bfa5c5faf30092c8d82af700754f8b`](https://github.com/developerfromjokela/opencarwings/commit/a9cda6da23bfa5c5faf30092c8d82af700754f8b).
