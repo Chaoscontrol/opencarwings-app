@@ -1,3 +1,25 @@
+## v0.0.38 - 2026-12-14 [Upstream Update]
+
+Upstream source: [`1.1 / 006766fe0392e1767950413c7a53aebed78723e4`](https://github.com/developerfromjokela/opencarwings/commit/006766fe0392e1767950413c7a53aebed78723e4).
+Comparison: [4c6e146...006766f](https://github.com/developerfromjokela/opencarwings/compare/4c6e146f466d7100469bab2189dc0dd58d990e74...006766fe0392e1767950413c7a53aebed78723e4).
+
+### Upstream commits
+
+- Merge pull request #124 from developerfromjokela/weblate-opencarwings-server-server (006766f)
+- Implement car transfer request API (9b15aa8)
+- chore(l10n): update Lithuanian translation (03d2a11)
+- chore(l10n): update Lithuanian translation (176981d)
+- chore(l10n): add Lithuanian translation (b6bf73b)
+- chore(l10n): update Dutch translation (515be0d)
+- Add ID view to shared access serializer (19c6048)
+- Merge pull request #104 from developerfromjokela/dependabot/pip/python-dateutil-approx-eq-4.0.0 (f03e65f)
+- Merge pull request #121 from developerfromjokela/dependabot/pip/pyotp-approx-eq-2.12.4 (912d1fd)
+- Merge pull request #122 from developerfromjokela/dependabot/pip/django-stubs-ext-6.1.3 (fdc5b78)
+- Enhance command timer retries (92d9a5d)
+- Bump django-stubs-ext from 6.1.2 to 6.1.3 (7e0dbb2)
+- Update pyotp requirement from ~=2.12.2 to ~=2.12.4 (4775918)
+- Update python-dateutil requirement from ~=2.9.0 to ~=4.0.0 (49f708c)
+
 ## v0.0.37 - 2026-12-12 [Upstream Update]
 
 Upstream source: [`1.1 / 4c6e146f466d7100469bab2189dc0dd58d990e74`](https://github.com/developerfromjokela/opencarwings/commit/4c6e146f466d7100469bab2189dc0dd58d990e74).
