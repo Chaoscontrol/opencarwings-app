@@ -1,3 +1,26 @@
+## v0.0.39 - 2026-12-26 [Upstream Update]
+
+Upstream source: [`1.1 / 03076532aec4defa4a126b66ebe4bf0817747452`](https://github.com/developerfromjokela/opencarwings/commit/03076532aec4defa4a126b66ebe4bf0817747452).
+Comparison: [006766f...0307653](https://github.com/developerfromjokela/opencarwings/compare/006766fe0392e1767950413c7a53aebed78723e4...03076532aec4defa4a126b66ebe4bf0817747452).
+
+### Upstream commits
+
+- Merge pull request #125 from developerfromjokela/dependabot/pip/pyotp-approx-eq-2.12.5 (0307653)
+- Merge pull request #127 from developerfromjokela/dependabot/pip/pycryptodome-approx-eq-4.8.0 (8d64537)
+- Merge pull request #128 from developerfromjokela/dependabot/pip/asgiref-approx-eq-3.14.0 (9518bc3)
+- Merge pull request #132 from developerfromjokela/weblate-opencarwings-server-server (7913021)
+- chore(l10n): update Japanese translation (40836f6)
+- chore(l10n): update Japanese translation (f814fab)
+- chore(l10n): update Japanese translation (bfcf379)
+- chore(l10n): update Japanese translation (0fc89ed)
+- chore(l10n): update Japanese translation (30d2348)
+- chore(l10n): update Japanese translation (3904201)
+- chore(l10n): update Japanese translation (09925f2)
+- chore(l10n): add Japanese translation (a2a421e)
+- Update asgiref requirement from ~=3.13.0 to ~=3.14.0 (d7aa6f1)
+- Update pycryptodome requirement from ~=4.6.0 to ~=4.8.0 (105c24d)
+- Update pyotp requirement from ~=2.12.4 to ~=2.12.5 (eddc664)
+
 ## v0.0.38 - 2026-12-14 [Upstream Update]
 
 Upstream source: [`1.1 / 006766fe0392e1767950413c7a53aebed78723e4`](https://github.com/developerfromjokela/opencarwings/commit/006766fe0392e1767950413c7a53aebed78723e4).
